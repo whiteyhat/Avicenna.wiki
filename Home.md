@@ -29,7 +29,7 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 ### Login user
 ###### Get the nonce provided randomly by the back-end
-**URL:** `/api/v0/sign`
+**URL:** `/api/v0/auth/sign`
 
 **METHOD:** `POST`
 
@@ -37,15 +37,22 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 **RESPONSE:** `{type, msg, nonce}`
 
-
 ***
 
 ### Verify signature
 ###### Authenticate the user based on the signature verification
-**URL:** `/api/v0/sign`
+**URL:** `/api/v0/auth/sign`
 
 **METHOD:** `POST`
 
 **REQUEST BODY:** `{ publicKey: <USER_PUBLIC_KEY>, signature: <USER_SIGNATURE>}`
 
 **RESPONSE:** `{type, msg, nonce}`
+
+### Logout
+###### Logout users
+**URL:** `/api/v0/auth/logout`
+
+**METHOD:** `POST`
+
+**RESPONSE:** `{type, msg}`
