@@ -11,7 +11,7 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 **METHOD:** `POST`
 
-**RESPONSE:** `{type, msg}
+**RESPONSE:** `{type, msg}`
 
 
 ***
@@ -22,7 +22,7 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 **METHOD:** `POST`
 
-**RESPONSE:** `{type, msg}
+**RESPONSE:** `{type, msg}`
 
 
 ***
@@ -35,7 +35,7 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 **REQUEST BODY:** `{ publicKey: <USER_PUBLIC_KEY>}`
 
-**RESPONSE:** `{type, msg, nonce}
+**RESPONSE:** `{type, msg, nonce}`
 
 
 ***
