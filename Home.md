@@ -48,5 +48,4 @@ All of the response include a `type` and `msg` object so you can display a [toas
 
 **REQUEST BODY:** `{ publicKey: <USER_PUBLIC_KEY>, signature: <USER_SIGNATURE>}`
 
-**RESPONSE:** `{type, msg, nonce}
-
+**RESPONSE:** `{type, msg, nonce}`
