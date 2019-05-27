@@ -1,8 +1,8 @@
 
 # Deployment of IPFS Node
 ## Required Hardware
-### [Android Smartphone](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node)
-Go to our page in the [wiki](https://github.com/whiteyhat/Hippocrates/wiki/Mobile-IPFS-Node) to read about how to set up an IPFS node in your android smartphone.
+### [Android Smartphone](https://github.com/whiteyhat/Avicenna/wiki/Mobile-IPFS-Node)
+Go to our page in the [wiki](https://github.com/whiteyhat/Avicenna/wiki/Mobile-IPFS-Node) to read about how to set up an IPFS node in your android smartphone.
 ### Computer / Laptop
 [Download IPFS](https://dist.ipfs.io/#go-ipfs)
 After downloading, untar the archive, and move the IPFS binary somewhere in your executables $PATH using the install.sh script:
@@ -20,7 +20,7 @@ Nice, It works! Now is time to add a browser extension to maximize the usage of 
 
 * [IPFS Companion](https://github.com/ipfs-shipyard/ipfs-companion)
 
-Once it is downloaded, you can browse through the Hippocrates private-offline network
+Once it is downloaded, you can browse through the Avicenna private-offline network
 
 # Deployment private-offline network
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
@@ -57,7 +57,7 @@ Nice! We have our private-offline network ready to go.
 Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b) to deploy a private network easily.
 
 
-# Deployment of Hippocrates
+# Deployment of Avicenna
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS private network operative**
 
@@ -164,7 +164,7 @@ First, login to the MyQSL server:
 `mysql -u root -p`
 Provide the root password you enter above while installing MySQL. Once you are logged in, create a new database:
 
-`CREATE DATABASE hippocrates;`
+`CREATE DATABASE avicenna;`
 Also, create a new user:
 
 `CREATE USER 'mezie'@'localhost' IDENTIFIED BY 'password';`
@@ -180,10 +180,10 @@ With the initial setups out of the way, let’s now focus on the app itself. We 
 
 
 ### Install the repository from the GitHub repository
-`sudo git clone https://github.com/whiteyhat/Hippocrates`
+`sudo git clone https://github.com/whiteyhat/Avicenna`
 Next, we install the dependencies:
 
-`cd Hippocrates`
+`cd Avicenna`
 `npm install`
 Next, create .env file:
 
@@ -204,7 +204,7 @@ DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_USER=<your_mysql_user>
 DB_PASSWORD=<your_mysql_password>
-DB_DATABASE=hippocrates
+DB_DATABASE=avicenna
 SESSION_DRIVER=cookie
 HASH_DRIVER=bcrypt
 SUDO_PASSWORD=<your_sudo_passwordr>
@@ -280,15 +280,15 @@ Now you should be able to access the app with your `IP_ADDRESS`. You should get 
 ***
 
 Install the repository from the GitHub repository:
-`sudo git clone https://github.com/whiteyhat/Hippocrates`
+`sudo git clone https://github.com/whiteyhat/Avicenna`
 Add it to your IPFS node:
-`ipfs add -r Hippocrates`
+`ipfs add -r Avicenna`
 
 This returns the hashes of each document. The latest hash is the file hash of the content. Remember that your content is accessible at `http://<your_ip_address>:8080/ipfs/<content_hash>`.
 
-Download the required dependencies `npm i`. Install a package manager to deploy Hippocrates by typing `sudo npm install pm2 -g`. Then deploy the node in your server typing `pm2 start Hippocrates/server.js`
+Download the required dependencies `npm i`. Install a package manager to deploy Avicenna by typing `sudo npm install pm2 -g`. Then deploy the node in your server typing `pm2 start Avicenna/server.js`
 ## Nodes do not have internet access
-If there is no internet access, the process is slightly longer. Hippocrates architecture is divided into a frontend and backend application. The frontend is located at `Hippocrates/public` while the backend is located dynamically in `Hippocrates/*` with the start endpoint in `Hippocrates/server.js`
+If there is no internet access, the process is slightly longer. Avicenna architecture is divided into a frontend and backend application. The frontend is located at `Avicenna/public` while the backend is located dynamically in `Avicenna/*` with the start endpoint in `Avicenna/server.js`
 
 You are required to configure your IPFS node to serve [P2P HTTP Proxy](https://github.com/ipfs/go-ipfs/blob/master/docs/experimental-features.md#p2p-http-proxy) as a backend. The p2p command needs to be enabled in the in config:
 
@@ -319,29 +319,29 @@ Next, have your application make a HTTP request to `127.0.0.1:3333/p2p/$SERVER_I
 ### Example
 #### On "server" node:
 
-`> echo -e "HTTP/1.1 200\nContent-length: 11\n\nHippocrates is here to save lives!!" | nc -l -p 3333`
+`> echo -e "HTTP/1.1 200\nContent-length: 11\n\nAvicenna is here to save lives!!" | nc -l -p 3333`
 
 #### On "client" node:
 
 `> curl http://localhost:8080/p2p/$SERVER_ID/http/`
-You should now see the resulting HTTP response: Hippocrates is here to save lives!!
+You should now see the resulting HTTP response: Avicenna is here to save lives!!
 
-Now, you are ready to start using Hippocrates. Go to `http://127.0.0.1:8080/ipfs/$HASH_OF_INDEX.HTML` It is time to access the platform and log yourself in to become the admin user.  
+Now, you are ready to start using Avicenna. Go to `http://127.0.0.1:8080/ipfs/$HASH_OF_INDEX.HTML` It is time to access the platform and log yourself in to become the admin user.  
 
 # Access 
 ## Web3 Requirement
 ### Mobile 
-As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Hippocrates can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or a simple web browser app [Coinbase Wallet Browser](https://wallet.coinbase.com/). 
+As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Avicenna can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or a simple web browser app [Coinbase Wallet Browser](https://wallet.coinbase.com/). 
 
 Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-web/) are required to provide secure and frictionless authentication for qualified healthcare practitioners based on self-sovereign identity. 
 
 ### Computer / Laptop 
-As described in the assumptions sections, Hippocrates assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Hippocrates can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [MetaMask](https://metamask.io/) extension installed in the web browser.
+As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Avicenna can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [MetaMask](https://metamask.io/) extension installed in the web browser.
 
 ## Login
 The website is deployed you should see something like this:
 
-It is important to unlock the metal mask to allow Hippocrates to recognise your public address. When you click on `login` for the first time. You are creating a new user as an admin.
+It is important to unlock the metal mask to allow Avicenna to recognise your public address. When you click on `login` for the first time. You are creating a new user as an admin.
 
 ## User types
 
@@ -349,4 +349,4 @@ It is important to unlock the metal mask to allow Hippocrates to recognise your 
 Admin users are the only user role who can add and delete users. This is designed to serve the health-care facilities interests, so it is a private network of only qualified health-care practitioners with no open access to others outside the facility.  
 
 ### Staff
-Staff users are qualified health-care practitioners added to Hippocrates by an admin user. They have access to their profile, the public identities from other staff for the passport validation guidelines and permissions to generate new passports.
+Staff users who are qualified health-care practitioners added to Avicenna by an admin user. They have access to their profile, the public identities from other staff for the passport validation guidelines and permissions to generate new passports.
