@@ -8,20 +8,20 @@ Healthcare settings using Avicenna are able to generate a modular passport for p
 
 
 ## Assumptions
-1. Avicenna assumes that at least the medical staff have access to a minimum technology infrastructure: smartphones or computers with a Web3 provider such as Metamask; an IPFS node which allows the offline interoperability; and, proactive staff to be instructed about how to use Avicenna.
+1. Avicenna assumes that at least the medical staff have access to a minimum technology infrastructure: smartphones or computers with a WebLN provider such as Web Joule; an IPFS node which allows the offline interoperability; and, proactive staff to be instructed about how to use Avicenna.
 2. Patients or legal guardians do not need any computer skills as Avicenna is designed by core to survive in the most reduced infrastructural environments.  So as to provide poor communities with access to the highest standards of health and health care using a p2p foundation and blockchain technology.
 
 ## [Medical Passport Modules](https://github.com/whiteyhat/Avicenna/wiki/Avicenna-Passport)
 ### Identity
-Avicenna passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Ethereum Public Ledger.
+Avicenna passport provides an identity module where patients or legal guardians can have access to a self-sovereign identity built on top of the Bitcoin chain.
 ### Medical Record
 Avicenna passport grants accurate, updated and complete information about patients or legal guardians at healthcare settings. 
 ### Medical Prescription
 Avicenna passport contains a health-care program implemented by a physician or any other qualified practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 ### Certification of Authenticity 
-Avicenna passport produces a blockchain certification of the patient's data that can be proven using the Ethereum Public Ledger through the passport validation guidelines.
+Avicenna passport produces a blockchain certification of the patient's data that can be proven using the Bitcoin chain through the passport validation guidelines.
 ### Qualified health-care practitioner signature
-Avicenna passport includes a signature provided by a qualified practitioner that can be proven using the Ethereum Public Ledger through the passport validation guidelines.
+Avicenna passport includes a signature provided by a qualified practitioner that can be proven using the Bitcoin Public Ledger through the passport validation guidelines.
 
 
 ## Architecture
@@ -41,9 +41,10 @@ This layer is at the application level to create an intuitive user experience fr
 This layer is at the protocol-stack level of the IPFS network. It requires to (a) have an IPFS node or (b) IPFS API access (such as [Infura.io](https://infura.io)) to secure the immutability of the data through Kademlia tools, hashing mechanics and data gateways. This layer is in charge to secure the patient's data integrity and provide an offline network.
 
 #### Layer 3 | Certification Layer
-This layer is at the protocol-stack level of the decentralized public ledger of Ethereum. It requires to access an Ethereum synced node accessible through the Layer 1 (UX Layer) via any web3 provided such as [MetaMask](https://metamask.io). This layer is in charge to store the proof of immutability (IPFS hash) from the patient medical passport into a block of the Ethereum blockchain using smart contracts.
+This layer is at the application-stack level of a hybrid system based on using the Satellite API provided by Blockstream or open time stamps. It requires to query the Blockstream satellite API through the Layer 1 (UX Layer) to upload the hashed data of the IPFS node to the satellite paying with lightning. This layer is in charge to store the proof of immutability (IPFS hash) from the patient medical passport into the Blockstream satellite.
 
-![UML Sequence Diagram](https://user-images.githubusercontent.com/31220861/58293567-e6718100-7dbd-11e9-8014-c9041dd42ff0.png)
+![Layer Flowchart](https://user-images.githubusercontent.com/31220861/58884861-7b8b4880-86e1-11e9-96cc-7eacc55adc46.png)
+
 
 ## [Deploy Avicenna in your health-care facility](https://github.com/whiteyhat/Avicenna/wiki/Deployment)
 
