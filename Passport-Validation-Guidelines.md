@@ -1,7 +1,7 @@
 ## Validate source authenticity 
 
 ### Open Time Stamps
-#### From Avicenna Platform
+#### From [Avicenna](https://avicenna.casa/passport/validate)
 ![ots verification](https://user-images.githubusercontent.com/31220861/58957742-8a393480-87a1-11e9-90cb-09900142a23d.png)
 ###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58957742-8a393480-87a1-11e9-90cb-09900142a23d.png)
 
