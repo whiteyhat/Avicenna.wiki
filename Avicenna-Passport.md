@@ -6,7 +6,7 @@ In order for a system like this to be successful, it needs to have adhered to a 
  [Christopher Allen’s The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html).
 
 ## Design
-<img width="800" alt="SSI" src="https://user-images.githubusercontent.com/31220861/57960535-37d2c980-7901-11e9-8c0b-6c280c0bfb90.png">
+![Auth Diagram](https://user-images.githubusercontent.com/31220861/58947815-01160380-8789-11e9-9f7a-d23d80c8d6b0.png)
 
 ### Step 1: Consistent User Model (Back-end)
 Having a User Model that contains the required fields for a digital signature operation (address, signature and message).
