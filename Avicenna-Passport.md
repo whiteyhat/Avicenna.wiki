@@ -29,7 +29,7 @@ Having the nonce, the public address and the signature, the back end can then cr
 To prevent the user from logging in again with the same signature (in case it gets compromised), we make sure that the next time the same user wants to log in, he/she needs to sign a new nonce. This is achieved by generating another random nonce for this user and persisting it to the database.
 
 ## Medical Staff
-Medical staff´s identity verification is digitally automatized through a [WebLN provider](https://webln.dev/) such as [Lightning Joule](https://lightningjoule.com/) to log in the platform. Avicenna uses an Ethereum wallet address to perform the medical staff´s identification. The process is frictionless: using [Lightning Joule](https://lightningjoule.com/) as a [WebLN provider](https://webln.dev/#/), medical staff have private and public keys. The private key is then used to encrypt a secret random number encoded by Avicenna as a hash. The encrypted hash -- along with other information, such as the hashing algorithm -- is the digital signature.
+Medical staff´s identity verification is digitally automatized through a [WebLN provider](https://webln.dev/) such as [Lightning Joule](https://lightningjoule.com/) to log in the platform. Avicenna uses a Bitcoin public key to perform the medical staff´s identification. The process is frictionless: using [Lightning Joule](https://lightningjoule.com/) as a [WebLN provider](https://webln.dev/#/), medical staff have private and public keys. The private key is then used to encrypt a secret random number encoded by Avicenna as a hash. The encrypted hash -- along with other information, such as the hashing algorithm -- is the digital signature.
 
 The reason for encrypting the secret instead of the entire message or document is that a hash function can convert an arbitrary input into a fixed length value, which is usually much shorter. This saves time since hashing is much faster than signing.
 
@@ -59,7 +59,7 @@ Some of the numerous benefits of the Avicenna medical records in healthcare faci
 
 * **Convenience and Efficiency**: Medical and office staff no longer have to waste time sorting through piles of records. Staff can access electronic medical records quickly and efficiently with just a few strokes on a keyboard and with the patient´s consent.
 
-* **Security**: The medical record is a module of the patient's passport, which is located in the IPFS distributed network. This network is private and offline without any access or entry point that may corrupt the data. The patient's passport is certified in a valid transaction by smart contracts in the Ethereum Public Ledger.
+* **Security**: The medical record is a module of the patient's passport, which is located in the IPFS distributed network. This network is private and offline without any access or entry point that may corrupt the data. The patient's passport is certified in a immutable data structure ectremely easy to detect when a fraudulent copy enters in the system due to the verification process in the passport validation guidelines.
 
 * **Saving Space**: Electronic medical records eliminate the need to store documents in bulky file cabinets, which frees up more space for medical supplies and equipment. 
 
