@@ -29,7 +29,8 @@ Avicenna passport includes a signature provided by a qualified practitioner that
 Only qualified health-care practitioners previously registered in Avicenna are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing an Avicenna medical passport is required that the patient inputs a  password to encrypt his/her data. 
 
 This creates an interesting behaviour because only qualified health-care practitioners are able to generate passports for patients but only patients are able to unencrypt to access and read their medical health records. This is done to allow patients or legal guardians to be the real owners of their data. However, patients can physically decide to store their private keys to unencrypt their health records at their clinics, becoming the clinics the custodians of their patient's data.
-![Flow-Chart Diagram](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
+![code2flow_AYbo4W](https://user-images.githubusercontent.com/31220861/58944544-5864a580-8782-11e9-8796-fd34f4fd334c.png)
+
 
 ### UML Sequence Diagram
 Avicenna is divided into 3 different layers:
