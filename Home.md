@@ -8,7 +8,7 @@ Healthcare settings using Avicenna are able to generate a modular passport for p
 
 
 ## Assumptions
-1. Avicenna assumes that at least the medical staff have access to a minimum technology infrastructure: smartphones or computers with a WebLN provider such as Web Joule; an IPFS node which allows the offline interoperability; and, proactive staff to be instructed about how to use Avicenna.
+1. Avicenna assumes that at least the medical staff have access to a minimum technology infrastructure: smartphones or computers with a [WebLN provider](https://webln.dev/) such as [Lightning Joule](https://lightningjoule.com/); an IPFS private network which allows the offline interoperability among health-care facilities; an IPFS node that provides the immutability data protections of patient encrypted data and, proactive staff to be instructed about how to use Avicenna.
 2. Patients or legal guardians do not need any computer skills as Avicenna is designed by core to survive in the most reduced infrastructural environments.  So as to provide poor communities with access to the highest standards of health and health care using a p2p network using [IPFS](https://ipfs.io/), Bitcoin to sign and verify digital signatures and Lightning Network to use bitcoin as a means of payment for certification purposes.
 
 ## [Medical Passport Modules](https://github.com/whiteyhat/Avicenna/wiki/Avicenna-Passport)
@@ -26,9 +26,9 @@ Avicenna passport includes a signature provided by a qualified practitioner that
 
 ## Architecture
 ### Flow-chart Diagram
-Only qualified health-care practitioners previously registered in Avicenna are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing an Avicenna medical passport is required that the patient inputs a  password to encrypt his/her data. 
+Only qualified health-care practitioners added by the health-care administrators who have deployed Aviccena in their facility are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing an Avicenna medical passport is required that the patient inputs a password to encrypt his/her data. 
 
-This creates an interesting behaviour because only qualified health-care practitioners are able to generate passports for patients but only patients are able to unencrypt to access and read their medical health records. This is done to allow patients or legal guardians to be the real owners of their data. However, patients can physically decide to store their private keys to unencrypt their health records at their clinics, becoming the clinics the custodians of their patient's data.
+This creates an interesting ethical data behaviour because only qualified health-care practitioners are able to generate passports for patients but only patients are able to unencrypt it to access and read their medical health records. This allows patients or legal guardians to be the real owners of their data. However, patients can physically decide to store their private keys to unencrypt their health records at their clinics, becoming the clinics the custodians of their patient's data if patients decide it.
 ![code2flow_AYbo4W](https://user-images.githubusercontent.com/31220861/58944544-5864a580-8782-11e9-8796-fd34f4fd334c.png)
 
 
