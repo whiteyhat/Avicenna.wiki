@@ -329,14 +329,10 @@ You should now see the resulting HTTP response: Avicenna is here to save lives!!
 Now, you are ready to start using Avicenna. Go to `http://127.0.0.1:8080/ipfs/$HASH_OF_INDEX.HTML` It is time to access the platform and log yourself in to become the admin user.  
 
 # Access 
-## Web3 Requirement
-### Mobile 
-As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a smartphone. Hence, Avicenna can be accessed through mobile clients such as [HTC Exodus](https://www.htcexodus.com) or a simple web browser app [Coinbase Wallet Browser](https://wallet.coinbase.com/). 
-
-Mobile clients that support [Web3](https://blockchainhub.net/web3-decentralized-web/) are required to provide secure and frictionless authentication for qualified healthcare practitioners based on self-sovereign identity. 
+## WebLN Requirement 
 
 ### Computer / Laptop 
-As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Avicenna can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [MetaMask](https://metamask.io/) extension installed in the web browser.
+As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Avicenna can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [Lightning Joule](https://lightningjoule.com/) extension installed in the web browser.
 
 ## Login
 The website is deployed you should see something like this:
