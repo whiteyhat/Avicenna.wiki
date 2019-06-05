@@ -1,6 +1,6 @@
 # Identity
 ## Self-Sovereign Identity
-Under the Avicenna's self-sovereign identity model, patients and medical staff who have an identifier (Public key - Private key encryption) present uniqueness claims relating to those identifiers without having to go through an intermediary. Avicenna allows a system with self-sovereign identity through blockchain technology in which no intermediary is needed.
+Under the Avicenna's self-sovereign identity model, patients and medical staff who have an identifier (Public key - Private key encryption) present uniqueness claims relating to those identifiers without having to go through an intermediary. Avicenna allows a system with self-sovereign identity through Bitcoin technology in which no intermediary is needed.
 
 In order for a system like this to be successful, it needs to have adhered to a set of guiding principles. Avicenna self-sovereign identity is based on
  [Christopher Allen’s The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html).
@@ -15,10 +15,10 @@ Having a User Model that contains the required fields for a digital signature op
 For each user in the database, generate a big random integer.
 
 ### Step 3: User Fetches Their Nonce (Front-end)
-Assuming MetaMask is present and unlocked, Avicenna gets the current MetaMask account’s public address.
+Assuming [Lightning Joule](https://lightningjoule.com/) is present and unlocked, Avicenna gets the current [Lightning Joule](https://lightningjoule.com/) account’s public key.
 
 ### Step 4: User Signs the Nonce (Front-end)
-Avicenna prompts MetaMask to show a confirmation popup for signing the message. The nonce will be displayed in this popup so that the user knows he/she isn’t signing any malicious data.
+Avicenna prompts [Lightning Joule](https://lightningjoule.com/) to show a confirmation popup for signing the message. The nonce will be displayed in this popup so that the user knows he/she isn’t signing any malicious data.
 
 When he/she accepts it, the signature is sent to the back.
 
@@ -29,7 +29,7 @@ Having the nonce, the public address and the signature, the back end can then cr
 To prevent the user from logging in again with the same signature (in case it gets compromised), we make sure that the next time the same user wants to log in, he/she needs to sign a new nonce. This is achieved by generating another random nonce for this user and persisting it to the database.
 
 ## Medical Staff
-Medical staff´s identity verification is digitally automatized through a Web3 provider such as Metamask to log in the platform. Avicenna uses an Ethereum wallet address to perform the medical staff´s identification. The process is frictionless: using Metamask as a web3 provider, medical staff have private and public keys. The private key is then used to encrypt a secret random number encoded by Avicenna as a hash. The encrypted hash -- along with other information, such as the hashing algorithm -- is the digital signature.
+Medical staff´s identity verification is digitally automatized through a [WebLN provider](https://webln.dev/) such as [Lightning Joule](https://lightningjoule.com/) to log in the platform. Avicenna uses an Ethereum wallet address to perform the medical staff´s identification. The process is frictionless: using [Lightning Joule](https://lightningjoule.com/) as a [WebLN provider](https://webln.dev/#/), medical staff have private and public keys. The private key is then used to encrypt a secret random number encoded by Avicenna as a hash. The encrypted hash -- along with other information, such as the hashing algorithm -- is the digital signature.
 
 The reason for encrypting the secret instead of the entire message or document is that a hash function can convert an arbitrary input into a fixed length value, which is usually much shorter. This saves time since hashing is much faster than signing.
 
@@ -43,7 +43,7 @@ This process happens in a matter of milliseconds, as it is represented below:
 ## Patients / Legal Guardians
 Patients or legal guardians´ identity verification is manually reviewed by the medical staff using the passport validation guidelines. Patients or legal guardians also use a decentralised identity mechanism inspired by Private key - Public key encryption. Avicenna is designed to work on environments without any technology infrastructure, and it assumes patients or legal guardians do not have access to technology. Therefore, they have their identity as a digital passport stored offline in the IPFS network. However, passports are not accessible without the patient or legal guardians´ private key.
 
-Patients or legal guardians have their identity inside their Avicenna passport certification. The first time a client or a legal guardian have access to an Avicenna-enabled health-care setting, they will receive a passport in the format of a paper. This paper contains a QR code which points to the digital access for their Avicenna passport stored in the health-care setting IPFS offline network and in the Ethereum blockchain.
+Patients or legal guardians have their identity inside their Avicenna passport certification. The first time a client or a legal guardian have access to an Avicenna-enabled health-care setting, they will receive a passport in the format of a paper. This paper contains a QR code which points to the digital access for their Avicenna passport stored in the health-care setting IPFS offline network.
 
 When any of the medical staff scan the QR code, the patient's passport will ask for the patient´s private key (password) to unencrypt the passport and view the data. Once the data is reviewed by the medical staff using the passport validation guidelines, the patient or legal guardian will be identified.
 
@@ -65,7 +65,7 @@ Some of the numerous benefits of the Avicenna medical records in healthcare faci
 
 ### Patients or legal guardians
 Some of the numerous benefits of Avicenna medical records in patients or legal guardians:
-* **Simplicity**: Avicenna assumes that patients do not have any IT knowledge. Patient's medical record lives in the Ethereum blockchain in the format of an immutable data structure. Just a simple QR code printed is required.
+* **Simplicity**: Avicenna assumes that patients do not have any IT knowledge. Patient's medical record lives in the IPFS node in the format of an immutable data structure linked to an authenticity stamp provided by a hybrid system based on the [Blockstream Satellite](https://blockstream.com/satellite/) or [Open Time Samps](https://opentimestamps.org/). Just a simple QR code printed is required.
 
 * ** Data ownership**: Medical records require a password to unencrypt and have access to the data. This password is created once the medical record is generated.
 
