@@ -1,17 +1,19 @@
 ## Validate source authenticity 
 
 ### Open Time Stamps
-#### From [Avicenna](https://avicenna.casa/passport/validate)
-![ots verification](https://user-images.githubusercontent.com/31220861/58957742-8a393480-87a1-11e9-90cb-09900142a23d.png)
-###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58957742-8a393480-87a1-11e9-90cb-09900142a23d.png)
+![OTS verifcication](https://user-images.githubusercontent.com/31220861/58961519-99bc7b80-87a9-11e9-8535-1d631464fedb.png)
 
-#### From [Open Time Stamps](https://opentimestamps.org/)
-![ots verification (1)](https://user-images.githubusercontent.com/31220861/58959433-67108400-87a5-11e9-89dd-5122a7b03285.png)
+###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58961519-99bc7b80-87a9-11e9-8535-1d631464fedb.png)
 
-###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58959433-67108400-87a5-11e9-89dd-5122a7b03285.png)
+1. Download the `.ots` file and the original data (`.pdf` file) from the Avicenna's passport.
+2. Go to [https://opentimestamps.org/](https://opentimestamps.org/) and paste first the `.ots` file and then the `.pdf` file.
+3. Click on verify
 
 ### Blockstream Satellite
 ![satellite verification](https://user-images.githubusercontent.com/31220861/58958347-fff1d000-87a2-11e9-9745-107e05b0904f.png)
+1. Go to Validate Passport from the Avicenna menu bar.
+2. Paste the `IPFS HASH`, `SATELLITE UUID` and `AUTH TOKEN`.
+3. Click on verify.
 ###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58958347-fff1d000-87a2-11e9-9745-107e05b0904f.png)
 
 1. The content hash from the Avicenna passport must be the same as the hash inside the data of the decoded smart contract input identified by the transaction hash (represented above with a green arrow).
@@ -24,9 +26,10 @@
 
 
 ## verify signature authenticity 
-![message verification](https://user-images.githubusercontent.com/31220861/58957707-71c91a00-87a1-11e9-9dec-41b34e8a83cc.png)
-###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58957707-71c91a00-87a1-11e9-9dec-41b34e8a83cc.png)
-1. Using [Etherscan](https://etherscan.io/verifySig) verify the same wallet address from **(a) the Passport Emitter section** and **(b) the transaction hash**, match identically to the Avicenna staff page, which can be found in the digital platform (represented in the example from above with the green arrows).
+###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58959800-1ea59600-87a6-11e9-94f6-6c9e0f3e61e8.png)
+![SIGNATURE VERIF](https://user-images.githubusercontent.com/31220861/58959800-1ea59600-87a6-11e9-94f6-6c9e0f3e61e8.png)
+1. Go to [https://tools.qz.sg/](https://tools.qz.sg/).
+1. Paste the `ADDRESS`, `SIGNATURE` and `MESSAGE` from the Avicenna's passport.
 
 ## Validate medical record authenticity
 ![data integrity](https://user-images.githubusercontent.com/31220861/58957740-89a09e00-87a1-11e9-857e-a756f7955ee9.png)
