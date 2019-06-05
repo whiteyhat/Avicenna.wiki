@@ -43,7 +43,7 @@ This layer is at the protocol-stack level of the IPFS network. It requires to (a
 #### Layer 3 | Certification Layer
 This layer is at the application-stack level of a hybrid system based on using the Satellite API provided by Blockstream or open time stamps. It requires to query the Blockstream satellite API through the Layer 1 (UX Layer) to upload the hashed data of the IPFS node to the satellite paying with lightning. This layer is in charge to store the proof of immutability (IPFS hash) from the patient medical passport into the Blockstream satellite.
 
-![Layer Flowchart](https://user-images.githubusercontent.com/31220861/58884861-7b8b4880-86e1-11e9-96cc-7eacc55adc46.png)
+![Layer-Flowchart](https://user-images.githubusercontent.com/31220861/58943052-403f5700-877f-11e9-974c-d1503795f4a8.png)
 
 
 ## [Deploy Avicenna in your health-care facility](https://github.com/whiteyhat/Avicenna/wiki/Deployment)
