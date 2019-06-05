@@ -9,7 +9,7 @@ Healthcare settings using Avicenna are able to generate a modular passport for p
 
 ## Assumptions
 1. Avicenna assumes that at least the medical staff have access to a minimum technology infrastructure: smartphones or computers with a WebLN provider such as Web Joule; an IPFS node which allows the offline interoperability; and, proactive staff to be instructed about how to use Avicenna.
-2. Patients or legal guardians do not need any computer skills as Avicenna is designed by core to survive in the most reduced infrastructural environments.  So as to provide poor communities with access to the highest standards of health and health care using a p2p foundation and blockchain technology.
+2. Patients or legal guardians do not need any computer skills as Avicenna is designed by core to survive in the most reduced infrastructural environments.  So as to provide poor communities with access to the highest standards of health and health care using a p2p network using [IPFS](https://ipfs.io/), Bitcoin to sign and verify digital signatures and Lightning Network to use bitcoin as a means of payment for certification purposes.
 
 ## [Medical Passport Modules](https://github.com/whiteyhat/Avicenna/wiki/Avicenna-Passport)
 ### Identity
@@ -19,14 +19,14 @@ Avicenna passport grants accurate, updated and complete information about patien
 ### Medical Prescription
 Avicenna passport contains a health-care program implemented by a physician or any other qualified practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 ### Certification of Authenticity 
-Avicenna passport produces a blockchain certification of the patient's data that can be proven using the Bitcoin chain through the passport validation guidelines.
+Avicenna passport produces a provable certification of the patient's data using on a hybrid system based on the [Blockstream Satellite](https://blockstream.com/satellite/) and [Open Time Stamps](https://opentimestamps.org/).
 ### Qualified health-care practitioner signature
 Avicenna passport includes a signature provided by a qualified practitioner that can be proven using the Bitcoin Public Ledger through the passport validation guidelines.
 
 
 ## Architecture
 ### Flow-chart Diagram
-Only qualified health-care practitioners previously registered in Avicenna are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing a Avicenna medical passport is required that the patient inputs a  password to encrypt his/her data. 
+Only qualified health-care practitioners previously registered in Avicenna are able to log in. This enables a closed network where only professional medical staff are added from inside. When a doctor is issuing an Avicenna medical passport is required that the patient inputs a  password to encrypt his/her data. 
 
 This creates an interesting behaviour because only qualified health-care practitioners are able to generate passports for patients but only patients are able to unencrypt to access and read their medical health records. This is done to allow patients or legal guardians to be the real owners of their data. However, patients can physically decide to store their private keys to unencrypt their health records at their clinics, becoming the clinics the custodians of their patient's data.
 ![Flow-Chart Diagram](https://user-images.githubusercontent.com/31220861/57961196-47eca800-7905-11e9-8059-81d05807cdbf.png)
