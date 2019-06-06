@@ -37,3 +37,12 @@
 1. Assert that the link from the passport points to `https://ipfs.io/ipfs/` + `<content_hash>`, as displayed above with a brown arrow.
 
 2. Verify that the medical record from the location `https://ipfs.io/ipfs/` + `<content_hash>` is identical to the medical record from the Avicenna passport, as represented above.
+
+## Validate Public Key identity
+![pubkey form the system](https://user-images.githubusercontent.com/31220861/59068542-a8dc2000-88b4-11e9-8454-d292b7fdf477.png)
+###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/59068542-a8dc2000-88b4-11e9-8454-d292b7fdf477.png)
+
+1. Go to the [staff](https://avicenna.casa/staff) page.
+2. Search for an identical match of the public key form the section `Passport Emitter` from the Avicenna's passport within in the list view of public keys from the [staff](https://avicenna.casa/staff) page.
+3. If no public key matches the [staff](https://avicenna.casa/staff) page, then it means the passport has been issued from a public key not registered in an Avicenna's platform. Thus the validation results in a not authentic passport.
+
