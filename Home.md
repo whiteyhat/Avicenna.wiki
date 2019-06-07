@@ -20,8 +20,14 @@ Avicenna passport grants accurate, updated and complete information about patien
 Avicenna passport contains a health-care program implemented by a physician or any other qualified practitioner in the form of detailed instructions that govern the plan of care for an individual patient.
 ### Certification of Authenticity 
 Avicenna passport produces a provable certification of the patient's data using on a hybrid system based on the [Blockstream Satellite](https://blockstream.com/satellite/) and [Open Time Stamps](https://opentimestamps.org/).
+
+### Your keys, Your bitcoin
+Avicenna is designed by core to allow the health-care facilities to have the full control of their private keys. In the ‘.env’ file the user can add their node details (‘GRPC Endpoint’, ‘macaroon’ and ‘TLS certificate’) when deploying Avicenna. In case of not having a bitcoin and lightning full node, you can still use Avicenna through Open Node. 
 ### Qualified health-care practitioner signature
 Avicenna passport includes a signature provided by a qualified practitioner that can be proven using the Bitcoin Public Ledger through the passport validation guidelines.
+
+### Health-care donation page
+Non-custodial feature that allows health-care facilities to receive donations using the invoice macaroon. Like tippin.me, but with a non-custodial option. 
 
 
 ## Architecture
