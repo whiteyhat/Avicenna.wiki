@@ -4,10 +4,17 @@
     + [Computer / Laptop](#Computer-/-Laptop)
 - [Deployment of Avicenna](#Deployment-of-Avicenna)
   * [Introduction](#Introduction)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+    + [Healthcare facilities with internet access](#Healthcare-facilities-with-internet-access)
+    + [Health-care facilities without internet access](#Healthcare-facilities-without-internet-access)
+- [Deployment private-offline network](#Deployment-private-offline-network)
+- [Access](#Access)
+  * [WebLN Requirement](#WebLN-Requirement)
+  * [Login](#Login)
+  * [User types](#User types)
+    + [Admin](#Admin)
+    + [Staff](#Staff)
+    + [Doctor](#Doctor)
+
 
 # Deployment of IPFS Node
 ## Required Hardware
