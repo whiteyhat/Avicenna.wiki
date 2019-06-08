@@ -1,3 +1,4 @@
+### Table of Contents
 - [Deployment of IPFS Node](#Deployment-of-IPFS-Node)
   * [Required Hardware](#Required-Hardware)
     + [Android Smartphone](#Android-Smartphone)
