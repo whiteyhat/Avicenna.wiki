@@ -173,7 +173,7 @@ Next, create .env file:
 
 vim .env
 And paste the following into it:
-```
+```javascript
 // .env
 
 # HOST DATA
