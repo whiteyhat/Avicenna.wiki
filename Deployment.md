@@ -5,7 +5,7 @@
 - [Deployment of Avicenna](#Deployment-of-Avicenna)
   * [Introduction](#Introduction)
     + [Healthcare facilities with internet access](#Healthcare-facilities-with-internet-access)
-    + [Health-care facilities without internet access](#Healthcare-facilities-without-internet-access)
+    + [Healthcare facilities without internet access](#Healthcare-facilities-without-internet-access)
 - [Deployment private-offline network](#Deployment-private-offline-network)
 - [Access](#Access)
   * [WebLN Requirement](#WebLN-Requirement)
@@ -54,7 +54,7 @@ This does not mean that patients are required to have internet access or technol
 
 2. Deployment for an health-care facility without internet access. This deployment is focused on clinics that have no internet access. It is a more complex deployment and it is highly experimental. It is assumed that the facility has no internet access and their staff have smartphones.
 
-## Health-care facilities with internet access
+## Healthcare facilities with internet access
 - ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) **STABLE**
 
 ***
@@ -257,7 +257,7 @@ Now you should be able to access the app with your `IP_ADDRESS`. You should get 
 
 
 
-## Health-care facilities without internet access
+## Healthcare facilities without internet access
 - ![#FCE404](https://placehold.it/15/FCE404/000000?text=+) **EXPERIMENTAL**
 
 ***
