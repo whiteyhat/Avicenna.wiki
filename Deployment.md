@@ -10,7 +10,7 @@
 - [Access](#Access)
   * [WebLN Requirement](#WebLN-Requirement)
   * [Login](#Login)
-  * [User types](#User types)
+  * [User types](#User-types)
     + [Admin](#Admin)
     + [Staff](#Staff)
     + [Doctor](#Doctor)
@@ -348,7 +348,6 @@ Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a
 # Access 
 ## WebLN Requirement 
 
-### Computer / Laptop 
 As described in the assumptions sections, Avicenna assumes that at least health-care facilities staff have access to minimum technology infrastructure, such as a computer. Hence, Avicenna can be accessed through a web browser client such as [Brave](https://brave.com/) or [Mozilla Firefox](https://www.mozilla.org/). It is important to have the [Lightning Joule](https://lightningjoule.com/) extension installed in the web browser.
 
 ## Login
