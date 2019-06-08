@@ -36,9 +36,6 @@ The reason for encrypting the secret instead of the entire message or document i
 The value of a hash is unique to the hashed data. Any change in the data, even a single character, will result in a different value. This attribute enables others to validate the integrity of the data by using the signer's public key to decrypt the hash.
 
 If the decrypted hash matches a second computed hash of the same data, it proves that the data hasn't changed since it was signed. If the two hashes don't match, the data has either been tampered with in some way -- integrity -- or the signature was created with a private key that doesn't correspond to the public key presented by the signer -- authentication.
-This process happens in a matter of milliseconds, as it is represented below:
-
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/31220861/57887606-c8d57200-7827-11e9-8e2f-6e30ea51083c.gif)
 
 ## Patients / Legal Guardians
 Patients or legal guardians´ identity verification is manually reviewed by the medical staff using the passport validation guidelines. Patients or legal guardians also use a decentralised identity mechanism inspired by Private key - Public key encryption. Avicenna is designed to work on environments without any technology infrastructure, and it assumes patients or legal guardians do not have access to technology. Therefore, they have their identity as a digital passport stored offline in the IPFS network. However, passports are not accessible without the patient or legal guardians´ private key.
