@@ -1,12 +1,14 @@
 - [Deployment of IPFS Node](#Deployment-of-IPFS-Node)
-  * [Sub-heading](#sub-heading)
-    + [Sub-sub-heading](#sub-sub-heading)
+  * [Required Hardware](#Required-Hardware)
+    + [Android Smartphone](#Android-Smartphone)
+    + [Computer / Laptop](#Computer-/-Laptop)
 - [Deployment of Avicenna](#Deployment-of-Avicenna)
-  * [Sub-heading](#sub-heading-1)
+  * [Introduction](#Introduction)
     + [Sub-sub-heading](#sub-sub-heading-1)
 - [Heading](#heading-2)
   * [Sub-heading](#sub-heading-2)
     + [Sub-sub-heading](#sub-sub-heading-2)
+
 # Deployment of IPFS Node
 ## Required Hardware
 ### [Android Smartphone](https://github.com/whiteyhat/Avicenna/wiki/Mobile-IPFS-Node)
@@ -28,41 +30,7 @@ Nice, It works! Now is time to add a browser extension to maximize the usage of 
 
 * [IPFS Companion](https://github.com/ipfs-shipyard/ipfs-companion)
 
-Once it is downloaded, you can browse through the Avicenna private-offline network
-
-# Deployment private-offline network
-- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
-
-***
-
-This allows IPFS nodes to only connect to other peers who have a shared secret key. We need to generate a pre-shared-key using [ipfs-swam-key-gen](https://github.com/Kubuxu/go-ipfs-swarm-key-gen):
-
-`go get github.com/Kubuxu/go-ipfs-swarm-key-gen/ipfs-swarm-key-gen`
-`ipfs-swarm-key-gen > ~/.ipfs/swarm.key`
-
-To join the private-offline network you need to get the key file from the nodes you want them in the network and save it to `~/.ipfs/swarm.key`.
-
-Now it is time to set up your private bootstrap nodes.vFirst, to prevent your node from even trying to connect to the default bootstrap nodes, run:
-`ipfs bootstrap rm --all`
-Then add your own bootstrap peers with:
-`ipfs bootstrap add <multiaddr>`
-
-**For example:**
-`ipfs bootstrap add /ip4/104.236.76.40/tcp/4001/ipfs/QmSoLV4Bbm51jM9C4gDYZQ9Cy3U6aXMJDAbzgu2fzaDs64`
-
-> What is a bootstrap node?
-
-Bootstrap nodes are no different from all other nodes in the network apart from the function they serve data.
-
-**Optional**
-
-To be extra cautious, You can also set the `LIBP2P_FORCE_PNET` environment variable to 1 to force the usage of private networks. If no private network is configured, the daemon will fail to start.
-
-Nice! We have our private-offline network ready to go.
-
-> Having some issues to understand this?
-
-Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b) to deploy a private network easily.
+Once it is downloaded, you can browse through the Avicenna private-offline network.
 
 
 # Deployment of Avicenna
@@ -335,6 +303,40 @@ Next, have your application make a HTTP request to `127.0.0.1:3333/p2p/$SERVER_I
 You should now see the resulting HTTP response: Avicenna is here to save lives!!
 
 Now, you are ready to start using Avicenna. Go to `http://127.0.0.1:8080/ipfs/$HASH_OF_INDEX.HTML` It is time to access the platform and log yourself in to become the admin user.  
+
+# Deployment private-offline network
+- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **It is required to have an IPFS node running**
+
+***
+
+This allows IPFS nodes to only connect to other peers who have a shared secret key. We need to generate a pre-shared-key using [ipfs-swam-key-gen](https://github.com/Kubuxu/go-ipfs-swarm-key-gen):
+
+`go get github.com/Kubuxu/go-ipfs-swarm-key-gen/ipfs-swarm-key-gen`
+`ipfs-swarm-key-gen > ~/.ipfs/swarm.key`
+
+To join the private-offline network you need to get the key file from the nodes you want them in the network and save it to `~/.ipfs/swarm.key`.
+
+Now it is time to set up your private bootstrap nodes.vFirst, to prevent your node from even trying to connect to the default bootstrap nodes, run:
+`ipfs bootstrap rm --all`
+Then add your own bootstrap peers with:
+`ipfs bootstrap add <multiaddr>`
+
+**For example:**
+`ipfs bootstrap add /ip4/104.236.76.40/tcp/4001/ipfs/QmSoLV4Bbm51jM9C4gDYZQ9Cy3U6aXMJDAbzgu2fzaDs64`
+
+> What is a bootstrap node?
+
+Bootstrap nodes are no different from all other nodes in the network apart from the function they serve data.
+
+**Optional**
+
+To be extra cautious, You can also set the `LIBP2P_FORCE_PNET` environment variable to 1 to force the usage of private networks. If no private network is configured, the daemon will fail to start.
+
+Nice! We have our private-offline network ready to go.
+
+> Having some issues to understand this?
+
+Please, go through this extender [guide](https://medium.com/@s_van_laar/deploy-a-private-ipfs-network-on-ubuntu-in-5-steps-5aad95f7261b) to deploy a private network easily.
 
 # Access 
 ## WebLN Requirement 
