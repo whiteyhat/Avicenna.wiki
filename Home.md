@@ -28,7 +28,7 @@ Avicenna is designed by core to allow the health-care facilities to have the ful
 Avicenna passport includes a signature provided by a qualified practitioner that can be proven using the Bitcoin Public Ledger through the passport validation guidelines.
 
 ### Health-care donation page
-Non-custodial feature that allows health-care facilities to receive donations using the invoice macaroon. Like tippin.me, but with a non-custodial option. 
+A non-custodial feature that allows health-care facilities to receive donations using the invoice macaroon. Like tippin.me, but with a non-custodial option. 
 
 
 ## Architecture
