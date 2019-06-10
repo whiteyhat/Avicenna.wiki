@@ -26,10 +26,12 @@
 
 
 ## verify signature authenticity 
-###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/58959800-1ea59600-87a6-11e9-94f6-6c9e0f3e61e8.png)
-![SIGNATURE VERIF](https://user-images.githubusercontent.com/31220861/58959800-1ea59600-87a6-11e9-94f6-6c9e0f3e61e8.png)
-1. Go to [https://tools.qz.sg/](https://tools.qz.sg/).
-1. Paste the `ADDRESS`, `SIGNATURE` and `MESSAGE` from the Avicenna's passport.
+###### [Open Picture in full screen](https://user-images.githubusercontent.com/31220861/59166331-d0d3b980-8b28-11e9-8429-c68623b1351c.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/31220861/59166331-d0d3b980-8b28-11e9-8429-c68623b1351c.png)
+
+1. Go to [https://avicenna.casa/validate](https://avicenna.casa/validate).
+2. Copy & Paste the `LIGHTNING PEER ID`, `SIGNATURE` and `MESSAGE` from the Avicenna's passport.
+3. Verify the diagnosis authenticity.
 
 ## Validate medical record authenticity
 ![data integrity](https://user-images.githubusercontent.com/31220861/58957740-89a09e00-87a1-11e9-857e-a756f7955ee9.png)
